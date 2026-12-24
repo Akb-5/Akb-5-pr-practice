@@ -1,5 +1,5 @@
 public class Greeting {
     public static void main(String[] args) {
-        System.out.println("Yo yo");
+        System.out.println("Yo yooo");
     }
 }
